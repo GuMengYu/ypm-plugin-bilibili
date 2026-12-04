@@ -1,0 +1,15 @@
+{
+  "name": "ypm-plugin-bilibili",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "check": "node --check index.js",
+    "test": "node --experimental-vm-modules tests/signin.mjs && node --experimental-vm-modules tests/lyrics.mjs && node --experimental-vm-modules tests/stream.mjs && node --experimental-vm-modules tests/playlists.mjs && node --experimental-vm-modules tests/comments.mjs && node --experimental-vm-modules tests/browse.mjs",
+    "test:live": "node --experimental-vm-modules tests/live.mjs && node --experimental-vm-modules tests/paging.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "bilibili",
+  "name": "Bilibili",
+  "version": "0.1.0",
+  "description": "Listen to audio from Bilibili videos: search, link paste, charts, multi-part videos, collections, favorites, comments, and subtitle lyrics.",
+  "author": "GuMengYu",
+  "repository": "https://github.com/GuMengYu/ypm-plugin-bilibili",
+  "minAppVersion": "3.0.0",
+  "main": "index.js",
+  "playback": "stream",
+  "searchKinds": ["tracks", "albums", "artists", "playlists"],
+  "permissions": {
+    "network": [
+      "api.bilibili.com",
+      "passport.bilibili.com",
+      "s.search.bilibili.com",
+      "b23.tv",
+      "bili2233.cn",
+      "*.bilivideo.com",
+      "*.bilivideo.cn",
+      "*.hdslb.com",
+      "aisubtitle.hdslb.com"
+    ]
+  },
+  "settings": [
+    {
+      "key": "savedOrder",
+      "label": "Saved Collections order",
+      "help": "Folder names, comma-separated, to show first in Saved Collections, in that order. Folders not listed follow in Bilibili's order. Example: 音乐合集, 默认收藏夹",
+      "type": "text"
+    },
+    {
+      "key": "signInMethod",
+      "label": "Sign-in method",
+      "type": "select",
+      "options": [
+        { "value": "", "label": "Automatic (Web page, QR fallback)" },
+        { "value": "web", "label": "Bilibili sign-in page" },
+        { "value": "qr", "label": "QR code" }
+      ]
+    }
+  ],
+  "navigation": [
+    { "builtin": "home" },
+    { "builtin": "liked" },
+    { "builtin": "savedAlbums" }
+  ]
+}
